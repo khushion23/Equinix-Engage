@@ -8,11 +8,10 @@ const ContactSection = () => {
   return (
     <section id="contact" className="py-8" ref={ref}>
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="border border-[#a259f7] rounded-2xl p-3 md:p-4 max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0" style={{boxShadow: '0 0 0 1px #a259f733'}}>
+        <div className="border border-[#a259f7] rounded-2xl p-4 md:p-8 max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0" style={{boxShadow: '0 0 0 1px #a259f733'}}>
           {/* Left: Text */}
           <div className="flex-1 min-w-[180px] w-full text-center md:text-left">
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold text-white mb-1">For More Queries</h2>
-            <div className="w-16 h-1 bg-[#a259f7] rounded-full mb-4" />
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold mb-3 bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500 text-transparent bg-clip-text">For More Queries</h2>
             <div className="text-white text-base md:text-lg leading-relaxed">
               <div className="mb-1">Rahul Kumawat</div>
               <div className="mb-1 text-[#7dd3fc]">+91-9967515423</div>

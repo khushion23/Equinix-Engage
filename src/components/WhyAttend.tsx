@@ -4,7 +4,7 @@ import { Users, Lightbulb, MessageCircle, Lock, Gift } from 'lucide-react';
 
 const reasons = [
   { icon: Users, title: 'Curated CXO Gathering', desc: 'An elite, handpicked audience of decision-makers' },
-  { icon: Lightbulb, title: 'Strategic AI Perspectives', desc: 'Insights from industry thought leaders' },
+  { icon: Lightbulb, title: 'Strategic Perspectives', desc: 'Insights from industry thought leaders' },
   { icon: MessageCircle, title: 'Peer-to-Peer Exchange', desc: 'Meaningful conversations with like-minded leaders' },
   { icon: Gift, title: 'Complimentary Participation', desc: 'An exclusive, invite-only experience at no cost' },
 ];

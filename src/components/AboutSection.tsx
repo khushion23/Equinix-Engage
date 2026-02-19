@@ -5,10 +5,7 @@ import React from 'react';
 
 import img1 from '@/assets/231257971.jpg';
 import img2 from '@/assets/62f66f8af16a0d0018e648c6.webp';
-import img3 from '@/assets/about-1.png';
 import img4 from '@/assets/about-2.png';
-import img5 from '@/assets/about-3.png';
-import img6 from '@/assets/about-4.png';
 import img7 from '@/assets/office.jpg';
 import img8 from '@/assets/premium_photo-1683120730432-b5ea74bd9047 (1).avif';
 import img9 from '@/assets/Working-in-an-open-office-1024x576-1.png';
@@ -16,10 +13,7 @@ import img9 from '@/assets/Working-in-an-open-office-1024x576-1.png';
 const aboutImages = [
   img1,
   img2,
-  img3,
   img4,
-  img5,
-  img6,
   img7,
   img8,
   img9,
@@ -36,7 +30,7 @@ function AboutImageCarousel() {
               key={i}
               src={src}
               alt="About carousel"
-              className="h-20 w-32 md:h-28 md:w-40 object-cover rounded-xl shadow-md"
+              className="h-24 w-36 md:h-32 md:w-48 object-cover rounded-xl shadow-md"
               draggable="false"
             />
           ))}
@@ -46,7 +40,7 @@ function AboutImageCarousel() {
               key={aboutImages.length + i}
               src={src}
               alt="About carousel duplicate"
-              className="h-20 w-32 md:h-28 md:w-40 object-cover rounded-xl shadow-md"
+              className="h-24 w-36 md:h-32 md:w-48 object-cover rounded-xl shadow-md"
               draggable="false"
             />
           ))}
@@ -79,7 +73,7 @@ const AboutSection = () => {
               <p>
                 An invite-only CXO evening exclusively curated for senior leaders across the
                 Pharma & Healthcare sector. This intimate gathering brings together decision-makers
-                to explore the convergence of AI-driven workloads and secure hybrid multi-cloud
+                to explore the convergence of modern workloads and secure hybrid multi-cloud
                 architectures.
               </p>
               <p>

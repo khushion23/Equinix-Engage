@@ -16,7 +16,7 @@ const Header = () => (
       {/* Register Now Button */}
       <a
         href="#register"
-        className="mt-2 sm:mt-0 sm:ml-8 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-white bg-gradient-to-r from-purple-600 to-blue-500 shadow-md transition-all duration-200 hover:from-purple-700 hover:to-blue-600 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 text-sm sm:text-base"
+        className="mt-2 sm:mt-0 sm:ml-8 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-white bg-gradient-to-r from-purple-600 to-blue-500 shadow-md transition-all duration-200 hover:from-purple-700 hover:to-blue-600 focus:outline-none focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 text-sm sm:text-base"
         style={{ letterSpacing: '0.03em' }}
       >
         Register Now

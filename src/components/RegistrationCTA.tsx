@@ -7,8 +7,7 @@ const RegistrationCTA = () => {
         <div className="grid md:grid-cols-2 gap-10 items-center">
           {/* Left: Form */}
           <div className="bg-transparent border border-[#a259f7] rounded-2xl p-6 md:p-7 flex flex-col items-center md:items-start shadow-lg pl-6 md:pl-16 ml-2 md:ml-8" style={{boxShadow: '0 0 0 1px #a259f733'}}>
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold text-white mb-1 text-center md:text-left">Register Your Interest</h2>
-            <div className="w-12 h-0.5 bg-[#a259f7] rounded-full mb-3 mx-auto md:mx-0" />
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold mb-3 text-center md:text-left bg-gradient-to-r from-purple-500 via-indigo-500 to-blue-500 text-transparent bg-clip-text">Register Your Interest</h2>
             <p className="text-[#a3adc2] mb-5 text-sm text-center md:text-left">Secure your seat at this exclusive executive forum</p>
             <form 
               className="w-full flex flex-col gap-3"

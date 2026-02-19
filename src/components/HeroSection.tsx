@@ -125,7 +125,7 @@ const HeroSection = () => {
             <div className="mt-8 mb-6">
               <span className="text-lg text-white/60">Connected Intelligence:</span>
               <br />
-              <span className="text-lg text-white/50">Where AI Meets Secure Hybrid Multi-Cloud Networks</span>
+              <span className="text-lg text-white/50">Where Innovation Meets Secure Hybrid Multi-Cloud Networks</span>
             </div>
             <div className="flex gap-6 text-sm text-white/80 mb-8 mt-4">
               <div className="flex items-center gap-2">

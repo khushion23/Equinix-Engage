@@ -39,7 +39,7 @@ const ThemesSection = () => {
             >
               <div className="relative w-full h-48 flip-3d transition-transform duration-700 group-hover:flip-rotate-y-180">
                 {/* Front: Only Image */}
-                <div className="absolute inset-0 h-full w-full rounded-2xl shadow-xl bg-background flex items-center justify-center p-3 flip-backface-hidden">
+                <div className="absolute inset-0 h-full w-full rounded-2xl shadow-xl bg-background flex items-center justify-center p-0 flip-backface-hidden">
                   <img src={t.img} alt={t.title} className="object-contain max-h-full max-w-full" />
                 </div>
                 {/* Back: Only Text */}
