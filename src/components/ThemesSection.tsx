@@ -3,9 +3,9 @@ import { useRef } from 'react';
 
 const themes = [
   { img: '/images/Ai- innovation.png', title: 'AI Innovation', desc: 'Driving AI innovation in regulated environments' },
-  { img: '/images/Data Integrity.png', title: 'Data Integrity', desc: 'Ensuring data integrity & compliance at scale' },
+  { img: '/images/Data-Integrity.png', title: 'Data Integrity', desc: 'Ensuring data integrity & compliance at scale' },
   { img: '/images/Interconnections.png', title: 'Interconnection', desc: 'Designing interconnection strategies for growth' },
-  { img: '/images/Future .png', title: 'Future Infrastructure', desc: 'Infrastructure roadmaps for future enterprises' },
+  { img: '/images/Future.png', title: 'Future Infrastructure', desc: 'Infrastructure roadmaps for future enterprises' },
 ];
 
 const ThemesSection = () => {

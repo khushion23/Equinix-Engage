@@ -27,7 +27,7 @@ const RegistrationCTA = () => {
           {/* Right: Video */}
           <div className="flex justify-center items-center">
             <video
-              src={"/7592140-hd_1920_1080_25fps (1).mp4"}
+              src={"/7592140-hd_1920_1080_25fps-1.mp4"}
               autoPlay
               loop
               muted

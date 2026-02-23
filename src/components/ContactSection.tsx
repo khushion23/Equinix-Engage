@@ -20,7 +20,7 @@ const ContactSection = () => {
           </div>
           {/* Right: GIF Illustration */}
           <div className="flex-1 flex justify-center md:justify-end items-center w-full mt-4 md:mt-0">
-            <img src="/Untitled design (4).gif" alt="Contact" className="w-32 sm:w-40 md:w-56 rounded-xl object-contain" />
+            <img src="/images/Untitled-design-4.gif" alt="Contact" className="w-32 sm:w-40 md:w-56 rounded-xl object-contain" />
           </div>
         </div>
       </div>

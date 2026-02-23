@@ -7,7 +7,7 @@ import img1 from '@/assets/231257971.jpg';
 import img2 from '@/assets/62f66f8af16a0d0018e648c6.webp';
 import img4 from '@/assets/about-2.png';
 import img7 from '@/assets/office.jpg';
-import img8 from '@/assets/premium_photo-1683120730432-b5ea74bd9047 (1).avif';
+import img8 from '/images/premium_photo-1683120730432-b5ea74bd9047-1.avif';
 import img9 from '@/assets/Working-in-an-open-office-1024x576-1.png';
 
 const aboutImages = [
